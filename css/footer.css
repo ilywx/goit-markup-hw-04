@@ -5,7 +5,7 @@
 
 .footer-block {
   display: flex;
-  align-items: top;
+  align-items: flex-start;
 }
 
 .text-block {
